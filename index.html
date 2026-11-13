@@ -173,7 +173,19 @@ footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-s
   <p class="sub">Newest first. All code is on GitHub.</p>
   <div class="grid">
     <div class="card featured">
-      <h3>OData Lakehouse <span class="new">New</span></h3>
+      <h3>Customer Churn Scoring <span class="new">New</span></h3>
+      <div class="meta">Python &middot; scikit-learn &middot; FastAPI</div>
+      <ul>
+        <li>Predicts which customers will churn from account, service and billing data, and ranks them by risk for a retention team.</li>
+        <li>scikit-learn pipeline with one-hot encoded categoricals and gradient boosting; 0.845 ROC-AUC on a held-out test set, against random and base-rate baselines.</li>
+        <li>Cost-based policy picks the contact threshold by expected value under a team capacity limit; FastAPI scoring service, 11 tests, Docker, CI green.</li>
+      </ul>
+      <div class="tags"><span>Machine Learning</span><span>Classification</span><span>FastAPI</span><span>Decision Policy</span><span>CI</span></div>
+      <a href="https://github.com/Lakshminarayana7844/customer-churn-scoring" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+    </div>
+
+    <div class="card featured">
+      <h3>OData Lakehouse</h3>
       <div class="meta">Python · pyarrow · CLI + dbt</div>
       <ul>
         <li>Installable toolkit that syncs any OData v4 service (the API style SAP systems expose) into a local Parquet lakehouse.</li>
